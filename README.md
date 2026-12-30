@@ -66,10 +66,14 @@ under `target/core/` to rebuild offline after the first build.
 
 ## Build a package
 
-Install the package builder on the host. This step needs Rust.
+Install the package builder on the host. Download the program for your computer from
+the [release page](https://github.com/xila-project/package_manager/releases/tag/xila-package-builder-v0.11.0)
+and put `xila-package` in a directory of your `PATH`. With Rust, you can build it
+instead:
 
 ```sh
-cargo install --locked --git https://github.com/xila-project/package_manager xila-package-builder
+cargo install --locked --git https://github.com/xila-project/package_manager \
+  --tag xila-package-builder-v0.11.0 xila-package-builder
 ```
 
 Review the mise configuration before trusting it. From the project directory,

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/xila-project/applications/main/schemas/shell-shortcut.schema.json",
+  "name": "Xila Zig App",
+  "command": "@bundle/executables/hello.elf",
+  "arguments": [],
+  "terminal": false,
+  "icon_string": "Z",
+  "icon_color": [53, 107, 88]
+}
